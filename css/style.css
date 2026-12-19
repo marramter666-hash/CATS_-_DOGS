@@ -1,0 +1,36 @@
+:root {
+    --color-negro: #000000;
+    --color-blanco: #000000;
+    --color-morado1: #000000;
+    --color-morado2: #000000;
+    --color-amarillo1: #000000;
+    --color-amarillo2: #000000;
+    --tipos-titulo: #000000;
+    --tipos-texto: #000000;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding: 0;
+    margin: 5vh 5vw;
+    box-sizing: border-box;
+}
+
+/* GENERAL */
+
+/* HEADER */
+header > div {
+    display: flex;
+    justify-content: space-around;
+}
+
+header > div > div {
+    display: flex;
+    justify-content: space-around;
+    gap: 5vw;
+}
