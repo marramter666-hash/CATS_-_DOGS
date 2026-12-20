@@ -36,7 +36,7 @@ a {
 
 /* HEADER */
 header {
-    padding: 4vh 5vw;
+    padding: 5vh 5vw;
     margin: 0vh 0vw;
     box-sizing: border-box;
     position: sticky;
@@ -79,6 +79,44 @@ header > div > div > nav > ul {
 .icono_header {
     width: 2vw;
     height: auto;
+}
+
+/* FORMULARIO */
+#formulario {
+    padding: 10vh 15vw;
+    margin: 0vh 0vw;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: right;
+    flex-direction: column;
+    gap: 10vh;
+}
+
+#formulario > div {
+    display: flex;
+    justify-content: right;
+    flex-direction: column;
+    gap: 5vh;
+}
+
+#form-apadrinar {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 3vh;
+}
+
+#form-apadrinar > :first-child > div , 
+#form-apadrinar > :nth-child(2) > div {
+    padding: 2vh 2vw;
+    margin: 2vh 0vw;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 25px;
+    border: var(--color-negro) solid 1px;
+    gap: 6vh;
 }
 
 /* FOOTER */
