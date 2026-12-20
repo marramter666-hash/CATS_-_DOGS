@@ -56,6 +56,12 @@ a {
     color: inherit;
 }
 
+a:hover {
+    background-color: var(--color-amarillo1);
+    border-color: var(--color-amarillo1);
+    color: var(--color-blanco);
+}
+
 input {
   border: none;
   outline: none;
@@ -79,7 +85,6 @@ button {
     cursor: pointer; 
     outline: none;
 }
-
 
 
 
@@ -312,6 +317,29 @@ header > div > div > nav > ul {
     justify-content: flex-end;
 }
 
+#carrusel_patrocinadores > div{
+    padding: 0vh 0vw;
+    margin: 0vh 0vw;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#carrusel_patrocinadores > div{
+    padding: 0vh 0vw;
+    margin: 0vh 0vw;
+    box-sizing: border-box;
+    width: 30vw;
+    height: 40vh;
+    border-radius: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 3vh;
+    border: var(--color-morado2) solid 2px;
+}
 
 /* PREGUNTAS MÁS COMUNES */
 #preguntas {
@@ -459,23 +487,9 @@ header > div > div > nav > ul {
     font-size: var(--size-24px);
 }
 
-/* MODALES FLOTANTES */
-/* #modal-bienvenida,
-#modal-detalle,
-#refuerzo {
-    position: fixed;
-    inset: 0;
-    background-color: rgba(0, 0, 0, 0.6);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    z-index: 999;
-} */
 
-/* #modal-detalle,
-#refuerzo {
-    display: none;
-} */
+
+
 
 /* POP UPS */
 .pop_up_peluditos {
@@ -536,7 +550,7 @@ header > div > div > nav > ul {
     gap: 1vh;
 }
 
-.pop_up_perritos_y_gatitos > div > :last-child > button {
+.pop_up_perritos_y_gatitos > div > :last-child > div {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -601,6 +615,29 @@ header > div > div > nav > ul {
 
 
 
+/* MODALES FLOTANTES */
+#modal-bienvenida,
+#modal-detalle,
+#refuerzo {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+#modal-detalle,
+#modal-bienvenida,
+#refuerzo {
+    display: none;
+}
+
+
+
+
+
 /* FOOTER */
 footer {
     padding: 4vh 5vw 10vh 3vw;
@@ -652,6 +689,11 @@ footer > :last-child > div > nav {
     gap: 1vh;
     font-size: var(--size-20px);
     color: var(--color-blanco);
+}
+
+footer > :last-child > div > nav > a:hover {
+    color: var(--color-amarillo1);
+    background-color: var(--color-morado1);
 }
 
 .img_footer {
