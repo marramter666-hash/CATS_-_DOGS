@@ -34,6 +34,11 @@ a {
     text-decoration: none;
 }
 
+input {
+  border: none;
+  outline: none;
+}
+
 /* HEADER */
 header {
     padding: 5vh 5vw;
@@ -62,6 +67,8 @@ header > div > div > nav > ul {
     padding: 1vh 2vw;
     margin: 0vh 0vw;
     box-sizing: border-box;
+    display: flex;
+    justify-content: center;
     border-radius: 15px;
     border: var(--color-negro) solid 1px;
     background-color: var(--color-blanco);
@@ -83,7 +90,7 @@ header > div > div > nav > ul {
 
 /* FORMULARIO */
 #formulario {
-    padding: 10vh 15vw;
+    padding: 5vh 15vw;
     margin: 0vh 0vw;
     box-sizing: border-box;
     display: flex;
@@ -100,23 +107,76 @@ header > div > div > nav > ul {
 }
 
 #form-apadrinar {
+    margin: 0vh 7vw;
     display: flex;
-    align-items: center;
     flex-direction: column;
     gap: 3vh;
 }
 
 #form-apadrinar > :first-child > div , 
 #form-apadrinar > :nth-child(2) > div {
-    padding: 2vh 2vw;
+    padding: 1vh 1vw;
     margin: 2vh 0vw;
     box-sizing: border-box;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 2vh;
+}
+
+#form-apadrinar > :first-child > :last-child > div {
+    padding: 1vh 1vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2vh;
+}
+
+.marco {
+    padding: 0vh 1vw;
+    margin: 0vh 0vw;
+    box-sizing: border-box;
     border-radius: 25px;
     border: var(--color-negro) solid 1px;
-    gap: 6vh;
+}
+
+#form-apadrinar > :last-child {
+    display: flex;
+    justify-content: center;
+}
+
+#form-apadrinar > :last-child > button{
+    display: flex;
+    justify-content: center;
+    padding: 2vh 3vw;
+    background-color: aqua;
+    border-radius: 25px;
+    border: var(--color-negro) solid 1px;
+}
+
+/* REFUERZO */
+#refuerzo {
+    padding: 0vh 0vw;
+    margin: 0vh 0vw;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#refuerzo > div {
+    padding: 0vh 0vw;
+    margin: 0vh 0vw;
+    box-sizing: border-box;
+    width: 30vw;
+    height: 40vh;
+    border-radius: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 3vh;
+    background-color: rgb(234, 127, 255);
 }
 
 /* FOOTER */
