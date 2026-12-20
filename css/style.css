@@ -61,6 +61,10 @@ input {
   outline: none;
 }
 
+h3 {
+    color: var(--color-morado1);
+}
+
 
 
 
@@ -236,20 +240,50 @@ header > div > div > nav > ul {
 }
 
 #informacion > div {
-    padding:  5vh 30vw 5vh 10vw;
+    padding:  0vh 19vw 0vh 7vw;
     margin: 0vh 0vw;
     box-sizing: border-box;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 5vw;
+    gap: 4vw;
 }
 
 #informacion > div > div {
     box-sizing: border-box;
     display: flex;
     justify-content: space-between;
-    gap: 5vw;
+    align-items: center;
+    gap: 2vw;
+}
+
+.texto_largo {
+    font-size: var(--size-20px);
+    font-weight: 200;
+    text-align: justify;
+}
+
+.texto_corto {
+    padding: 0vh 2vw;
+    font-family: var(--fuente-detalle);
+    font-size: var(--size-36px);
+    font-weight: 400;
+    background-color: var(--color-morado1);
+    width: 20vw;
+    height: 25vh;
+    line-height: 1.2;
+    color: var(--color-blanco);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 25px;
+}
+
+.texto_numero {
+    font-family: var(--fuente-detalle);
+    font-size: 7rem;
+    font-weight: 600;
+    color: var(--color-amarillo1);
 }
 
 /* PATROCINADORES */
