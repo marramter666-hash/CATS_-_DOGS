@@ -1,6 +1,6 @@
 :root {
     --color-negro: #000000;
-    --color-blanco: #000000;
+    --color-blanco: #ffffff;
     --color-morado1: #000000;
     --color-morado2: #000000;
     --color-amarillo1: #000000;
@@ -17,20 +17,64 @@
 
 body {
     padding: 0;
-    margin: 5vh 5vw;
+    margin: 0vh 0vw;
     box-sizing: border-box;
 }
 
 /* GENERAL */
-
-/* HEADER */
-header > div {
-    display: flex;
-    justify-content: space-around;
+ul {
+    list-style: none;
 }
 
-header > div > div {
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* HEADER */
+header {
+    padding: 4vh 5vw;
+    margin: 0vh 0vw;
+    box-sizing: border-box;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header > button {
+    display: none;
+}
+
+header > div , 
+header > div > nav > ul ,  
+header > div > div ,
+header > div > div > nav > ul {
     display: flex;
     justify-content: space-around;
-    gap: 5vw;
+    align-items: center;
+    gap: 2vw;
+}
+
+.boton_header {
+    padding: 1vh 2vw;
+    margin: 0vh 0vw;
+    box-sizing: border-box;
+    border-radius: 15px;
+    border: var(--color-negro) solid 1px;
+    background-color: var(--color-blanco);
+}
+
+#btn-especie-header {
+    padding: 1vh 2vw;
+    margin: 0vh 0vw;
+    box-sizing: border-box;
+    border-radius: 15px;
+    background-color: aqua;
+}
+
+.icono_header {
+    width: 2vw;
 }
