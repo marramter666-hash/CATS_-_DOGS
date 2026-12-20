@@ -19,7 +19,7 @@
     --size-40px: 2.5rem;
     --size-48px: 3rem;
     --size-64px: 4rem;
-    --size-200px: 12.5rem;
+    --size-200px: 4.5rem;
 }
 
 * {
@@ -34,6 +34,7 @@ body {
     box-sizing: border-box;
     font-family: var(--fuente-principal);
     font-size: var(--size-24px);
+    color: var(--color-negro);
 }
 
 
@@ -52,6 +53,7 @@ li {
 
 a {
     text-decoration: none;
+    color: inherit;
 }
 
 input {
@@ -124,7 +126,7 @@ header > div > div > nav > ul {
 
 /* INTRO */
 #intro{
-    padding: 23vh 0vw 0vh 0vw;
+    padding: 21vh 0vw 0vh 0vw;
     margin: 0vh 0vw;
     box-sizing: border-box;
     background-color: var(--color-morado1);
@@ -152,7 +154,7 @@ header > div > div > nav > ul {
     margin: 0vh 0vw;
     box-sizing: border-box;
     width: auto;
-    height: 20vh;
+    height: 10vh;
 }
 
 #intro > :last-child > img {
@@ -169,31 +171,36 @@ header > div > div > nav > ul {
 
 /* QUIENES SOMOS */
 #quienes_somos {
-    padding: 5vh 10vw 5vh 0vw;
+    padding: 30vh 10vw 25vh 0vw;
     margin: 0vh 0vw;
     box-sizing: border-box;
     display: flex;
     justify-content: space-between;
-    gap: 5vw;
+    gap: 4vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 #quienes_somos > :first-child {
     display: inline-block;
     transform: rotate(-90deg);
     height: fit-content; 
-    align-self: center;
+    align-self: left;
+    font-family: var(--fuente-detalle);
+    font-size: var(--size-200px);
+    line-height: 1.2;
+    color: var(--color-morado1);
 }
-
-/* #quienes_somos > :last-child {
-    padding: 7vh 0vw 5vh 0vw;
-    margin: 0vh 0vw;
-} */
 
 #quienes_somos > :last-child > p {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    font-size: var(--size-20px);
+    font-weight: 200;
+    line-height: 1.5;
 }
 
 

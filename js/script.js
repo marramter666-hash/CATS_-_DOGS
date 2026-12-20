@@ -1,12 +1,14 @@
-var typed = new Typed("#typed", {
-    stringsElement: '#typed-strings',
-    typeSpeed: 50,
-    backSpeed: 30,
-    backDelay: 500,
-    startDelay: 1000,
-    loop: true,
-});
+$(document).ready(function () {
+    var typed = new Typed("#typed", {
+        stringsElement: '#typed-strings',
+        typeSpeed: 50,
+        backSpeed: 30,
+        backDelay: 500,
+        startDelay: 1000,
+        loop: true,
+    });
 
+})
 
 
 //MENÚ HAMBURGESA
