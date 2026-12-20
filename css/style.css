@@ -22,6 +22,11 @@ body {
     font-family: var(--fuente-principal);
 }
 
+
+
+
+
+
 /* GENERAL */
 ul {
     list-style: none;
@@ -40,15 +45,21 @@ input {
   outline: none;
 }
 
+
+
+
+
+
 /* HEADER */
 header {
     padding: 2vh 5vw;
     margin: 0vh 0vw;
     box-sizing: border-box;
-    position: sticky;
     top: 0;
     height: 80px;
     z-index: 100;
+    position: fixed; 
+    width: 100%;
 }
 
 header > button {
@@ -90,13 +101,18 @@ header > div > div > nav > ul {
     height: auto;
 }
 
+
+
+
+
+
 /* INTRO */
 #intro{
-    padding: 40vh 0vw 0vh 0vw;
+    padding: 23vh 0vw 0vh 0vw;
     margin: 0vh 0vw;
     box-sizing: border-box;
     background-color: aqua;
-    margin-top: -20vh;
+    margin-top: 0vh;
     display: flex;
     flex-direction: column;
     gap: 8vh;
@@ -130,6 +146,10 @@ header > div > div > nav > ul {
     height: auto;
 }
 
+
+
+
+
 /* QUIENES SOMOS */
 #quienes_somos {
     padding: 5vh 10vw 5vh 0vw;
@@ -143,6 +163,8 @@ header > div > div > nav > ul {
 #quienes_somos > :first-child {
     display: inline-block;
     transform: rotate(-90deg);
+    height: fit-content; 
+    align-self: center;
 }
 
 /* #quienes_somos > :last-child {
@@ -156,6 +178,31 @@ header > div > div > nav > ul {
     justify-content: center;
     align-items: center;
 }
+
+
+
+
+
+
+/* PELUDITOS */
+#peluditos {
+    padding:  5vh 10vw 15vh 10vw;
+    margin: 0vh 0vw;
+    box-sizing: border-box;
+}
+
+#peluditos > :first-child{
+    display: flex;
+    justify-content: space-between;
+}
+
+#galeria_peluditos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    padding: 4vh 10vw;
+}
+
 
 /* INFORMACIÓN */
 #informacion {
@@ -179,6 +226,17 @@ header > div > div > nav > ul {
     display: flex;
     justify-content: space-between;
     gap: 5vw;
+}
+
+/* PATROCINADORES */
+#patrocinadores {
+    padding:  5vh 10vw 15vh 10vw;
+    margin: 0vh 0vw;
+}
+
+#patrocinadores > h3{
+    display: flex;
+    justify-content: flex-end;
 }
 
 
@@ -249,7 +307,7 @@ header > div > div > nav > ul {
 
 /* FORMULARIO */
 #formulario {
-    padding: 5vh 15vw;
+    padding: 15vh 15vw;
     margin: 0vh 0vw;
     box-sizing: border-box;
     display: flex;
