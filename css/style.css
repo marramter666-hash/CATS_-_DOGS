@@ -42,7 +42,7 @@ input {
 
 /* HEADER */
 header {
-    padding: 5vh 5vw;
+    padding: 2vh 5vw;
     margin: 0vh 0vw;
     box-sizing: border-box;
     position: sticky;
@@ -162,7 +162,65 @@ header > div > div > nav > ul {
     padding:  5vh 10vw 15vh 10vw;
     margin: 0vh 0vw;
     box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
 }
+
+#preguntas > div {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.acordeon__item {
+    background-color: aquamarine;
+    border: 1px solid var(--color-blanco);
+    border-radius: 50px;
+    overflow: hidden;
+}
+
+.acordeon__titulo {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 1.1rem 1.3rem;
+    text-align: left;
+    color: var(--color-texto);
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.acordeon__titulo::after {
+    content: "+";
+    margin-left: auto;
+    font-size: 1.5rem;
+    font-weight: 400;
+    line-height: 1;
+    color: var(--color-acento);
+    transition: transform var(--transicion);
+}
+
+.acordeon__titulo.abierto::after {
+    transform: rotate(45deg);
+}
+
+.acordeon__contenido {
+    display: none;
+    padding: 0 1.3rem 1.3rem 3.1rem;
+    color: var(--color-suave);
+}
+
+.acordeon__contenido p + p {
+    margin-top: 0.6rem;
+}
+
+.acordeon__contenido strong {
+    color: var(--color-texto);
+}
+
 
 /* FORMULARIO */
 #formulario {
