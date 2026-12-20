@@ -20,7 +20,8 @@
 
 <body>
     <header>
-        <div>
+        <button id="btn-hamburguesa" type="button"><i class="fa-solid fa-bars"></i></button>
+        <div id="buttom_navegacion">
             <nav>
                 <ul>
                     <li>
@@ -41,7 +42,7 @@
                             <a href="index.html">Home</a>
                         </li>
                         <li>
-                            <button>PERRITOS</button>   
+                            <button id="btn-especie-header">PERRITOS</button>   
                         </li>
                     </ul>
                 </nav>
@@ -51,7 +52,7 @@
     </header>
 
     <main>
-        <section>
+        <section id="intro">
             <div>
                 <img src="img/gato1.png" alt="...">
                 <img src="img/perro1.png" alt="...">
@@ -64,7 +65,7 @@
             </div>
         </section>
 
-        <section>
+        <section id="quienes_somos">
             <div>
                 <h2>¿quiénes somos?</h2>
             </div>
@@ -76,10 +77,10 @@
             </div>
         </section>
 
-        <section>
+        <section id="peluditos">
             <div>
                 <div>
-                    <select>
+                    <select id="filtro">
                         <option>Elige una etiqueta</option>
                         <option>cute (monos)</option>
                         <option>orange (naranjas)</option>
@@ -92,14 +93,14 @@
                 </div>
                 <h3>¡NUESTROS PELUDITOS!</h3>
             </div>
-            <div>
+            <div id="galeria_peluditos">
                 <div data-id="peluditos1">
                     <a href="#"><img src="#" alt=""></a>
                 </div>
             </div>
         </section>
 
-        <section>
+        <section id="informacion">
             <h3>¿CÓMO APADRINO?</h3>
             <div>
                 <p>1. Lo primero de todo, debes de tener muy claro si prefieres un gatito o perrito y buscar entre nuestras espléndidas opciones hasta encontrar la conexión con tu peludito esperado.</p>
@@ -130,9 +131,9 @@
             </div>
         </section>
 
-        <section>
+        <section id="patrocinadores">
             <h3>CONOCE A OTROS PATROCINADORES</h3>
-            <div>
+            <div id="carrusel_patrocinadores">
                 <div>
                     <img src="#" alt="">
                     <div>
@@ -146,60 +147,60 @@
             </div>
         </section>
 
-        <section>
+        <section id="preguntas">
             <h3>PREGUNTAS MÁS COMUNES</h3>
             <div>
                 <div>
-                    <button>
+                    <button type="button">
                         <span></span>
                         ¿Dónde están los peluditos?
                     </button>
-                    <div>
+                    <div class="acordeon__contenido">
                         <p>Todos los peluditos poseen un techo bajo el que dormir en diversos centros, perreras, criaderos o incluso... ¡casas de acogida! Si estás buscando un sitio en específico revisa nuestra lista de colaboradores en la sección "Eventos".</p>
                     </div>
                 </div>
                 <div>
-                    <button>
+                    <button type="button">
                         <span></span>
                         ¿De qué otras maneras puedo ayudar?
                     </button>
-                    <div>
+                    <div class="acordeon__contenido">
                         <p>Muchos de las perreras y criaderos que colaboran con *PUNKI realizan actividades como puertas abiertas o piden ayuda con la mano de obra. ¡Si tienes tiempo acércate y echa una mano! Seguro hay alguien muy especial que te está esperado...</p>
                     </div>
                 </div>
                 <div>
-                    <button>
+                    <button type="button">
                         <span></span>
                         ¿Cómo puedo adoptar?
                     </button>
-                    <div>
+                    <div class="acordeon__contenido">
                         <p>¡Muy fácil! Envíanos un correo a punkirefugioymas@gmail.com o rellenando la encuesta en el apartado de arriba de "Adopta". Tras unas cuantas preguntas y verificación de datos se te pondrá en contacto con el centro que tiene a tu peludito, dependiendo de este tendrás un periodo de prueba o adaptación.</p>
                     </div>
                 </div>
                 <div>
-                    <button>
+                    <button type="button">
                         <span></span>
                         ¿Puedo conocer a mi peludito apadrinado?
                     </button>
-                    <div>
+                    <div class="acordeon__contenido">
                         <p>¡Sí! Tan solo tienes que mandarnos un correo a través de punkirefugioymas@gmail.com, y verificar un par de datos, después llamamos al centro que tiene a tu peludito y... ¡hacemos que ocurra la magia!</p>
                     </div>
                 </div>
                 <div>
-                    <button>
+                    <button type="button">
                         <span></span>
                         ¿Cómo puedo comprobar que el dinero ayuda a mi peludito?
                     </button>
-                    <div>
+                    <div class="acordeon__contenido">
                         <p>Si tienes alguna duda sobre el dinero que das a los peluditos puedes revisarlo a través de la opción de correos mensuales que mandamos a los padrinos, donde mostramos fotografías y listas de facturas donde indicamos a donde se distribuye el dinero.</p>
                     </div>
                 </div>
                 <div>
-                    <button>
+                    <button type="button">
                         <span></span>
                         ¿Puedo apadrinar a más de un peludito?
                     </button>
-                    <div>
+                    <div class="acordeon__contenido">
                         <p>No, lo sentimos y apreciamos mucho vuestro interés. Solamente se puede apadrinar a un gatito y un perrito por usuario a la vez.
                         Poseemos una política muy estricta al respecto para un mejor control y cuidado con cada peludito, y de este modo reforzar los lazos con el usuario.</p>
                     </div>
@@ -208,8 +209,8 @@
         </section>
     </main>
 
-    <div class="pop_up_peluditos"></div>
-    <div class="pop_up_perritos_y_gatitos">
+    <div id="modal-detalle" class="pop_up_peluditos"></div>
+    <div id="modal-bienvenida" class="pop_up_perritos_y_gatitos">
         <div>
             <p>*PUNKI</p>
             <p>¿Qué prefieres?</p>
@@ -235,7 +236,7 @@
             </nav>
             <nav>
                 <a href="index.html">Home</a>
-                <button>RERRITOS</button>
+                <button id="btn-especie-footer">PERRITOS</button>
             </nav>
         </div>
         <div>
