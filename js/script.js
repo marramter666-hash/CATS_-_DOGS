@@ -33,3 +33,23 @@ $(".acordeon__titulo").on("click", function() {
     contenido.slideToggle("slow");
     $(this).toggleClass("abierto");
 })
+
+
+// VALIDACIÓN FORMULARIO
+$("#form-apadrinar").on("submit", function (e) {
+        e.preventDefault();
+
+        const nombre = $("#nombre").val().trim();
+        const email = $("#email").val().trim();
+        const tel = $("#tel").val().trim();
+
+        if (nombre === "" || email === "" || tel === "") {
+            alert("¡Ups! Por favor, rellena el formulario para apadrinar.");
+        } else {
+
+
+            $("#refuerzo").fadeIn().css("display", "flex");
+        }
+
+
+})

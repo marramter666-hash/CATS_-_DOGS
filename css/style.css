@@ -69,6 +69,17 @@ h4 {
     font-weight: 200;
 }
 
+button {
+    background: none; 
+    border: none;   
+    padding: 0;  
+    margin: 0; 
+    font: inherit;  
+    color: inherit;
+    cursor: pointer; 
+    outline: none;
+}
+
 
 
 
@@ -344,6 +355,9 @@ header > div > div > nav > ul {
     background: none;
     border: none;
     cursor: pointer;
+    font-size: var(--size-28px);
+    font-family: var(--fuente-principal);
+    font-weight: 600;
 }
 
 .acordeon__titulo::after {
@@ -364,7 +378,7 @@ header > div > div > nav > ul {
     display: none;
     padding: 1rem 4rem 3rem 7rem;
     color: var(--color-blanco);
-
+    font-weight: 300;
 }
 
 .acordeon__contenido p + p {
@@ -464,7 +478,42 @@ header > div > div > nav > ul {
 } */
 
 /* POP UPS */
+.pop_up_peluditos {
+    padding: 0vh 0vw;
+    margin: 0vh 0vw;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pop_up_peluditos > div {
+    padding: 0vh 0vw;
+    margin: 0vh 0vw;
+    box-sizing: border-box;
+    width: 60vw;
+    height: 70vh;
+    border-radius: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 3vh;
+    background-color: var(--color-morado2);
+}
+
+
+
 .pop_up_perritos_y_gatitos {
+    padding: 0vh 0vw;
+    margin: 0vh 0vw;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pop_up_perritos_y_gatitos > div {
     padding: 0vh 0vw;
     margin: 0vh 0vw;
     box-sizing: border-box;
@@ -476,17 +525,43 @@ header > div > div > nav > ul {
     align-items: center;
     flex-direction: column;
     gap: 3vh;
-    background-color: rgb(234, 127, 255);
+    background-color: var(--color-morado2);
 }
 
-/* .pop_up_perritos_y_gatitos {
+.pop_up_perritos_y_gatitos > div > :first-child {
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    width: 30vw;
-    height: 40vh;
-} */
+    gap: 1vh;
+}
+
+.pop_up_perritos_y_gatitos > div > :last-child > button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1vh;
+}
+
+.pop_up_perritos_y_gatitos > div > :first-child > :first-child {
+    color: var(--color-blanco);
+    font-family: var(--fuente-detalle);
+}
+.pop_up_perritos_y_gatitos > div > :first-child > :last-child {
+    color: var(--color-morado1);
+    font-size: var(--size-40px);
+}
+.pop_up_perritos_y_gatitos > div > :last-child > :first-child {
+    color: var(--color-blanco);
+    font-family: var(--fuente-detalle);
+}
+.pop_up_perritos_y_gatitos > div > :last-child > :last-child {
+    color: var(--color-blanco);
+    font-family: var(--fuente-detalle);
+}
+
+
 
 /* REFUERZO */
 #refuerzo {
@@ -510,8 +585,21 @@ header > div > div > nav > ul {
     align-items: center;
     flex-direction: column;
     gap: 3vh;
-    background-color: rgb(234, 127, 255);
+    background-color: var(--color-morado2);
 }
+
+#refuerzo > div > :first-child {
+    color: var(--color-blanco);
+    font-family: var(--fuente-detalle)
+}
+
+#refuerzo > div > :last-child {
+    color: var(--color-morado1);
+}
+
+
+
+
 
 /* FOOTER */
 footer {
