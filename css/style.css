@@ -5,8 +5,8 @@
     --color-morado2: #000000;
     --color-amarillo1: #000000;
     --color-amarillo2: #000000;
-    --tipos-titulo: #000000;
-    --tipos-texto: #000000;
+    --fuente-principal: 'League Spartan', sans-serif;
+    --fuente-detalle: 'Lemonada';
 }
 
 * {
@@ -19,6 +19,7 @@ body {
     padding: 0;
     margin: 0vh 0vw;
     box-sizing: border-box;
+    font-family: var(--fuente-principal);
 }
 
 /* GENERAL */
@@ -46,6 +47,7 @@ header {
     box-sizing: border-box;
     position: sticky;
     top: 0;
+    height: 80px;
     z-index: 100;
 }
 
@@ -86,6 +88,80 @@ header > div > div > nav > ul {
 .icono_header {
     width: 2vw;
     height: auto;
+}
+
+/* INTRO */
+#intro{
+    padding: 40vh 0vw 0vh 0vw;
+    margin: 0vh 0vw;
+    box-sizing: border-box;
+    background-color: aqua;
+    margin-top: -20vh;
+    display: flex;
+    flex-direction: column;
+    gap: 8vh;
+}
+
+#intro > :first-child {
+    padding: 0vh 10vw;
+    margin: 0vh 0vw;
+    box-sizing: border-box;
+    width: auto;
+    height: 20vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 5vh;
+}
+
+#intro > :first-child > div > img {
+    padding: 0vh 0vw;
+    margin: 0vh 0vw;
+    box-sizing: border-box;
+    width: auto;
+    height: 20vh;
+}
+
+#intro > :last-child > img {
+    padding: 0vh 0vw;
+    margin: 0vh 0vw;
+    box-sizing: border-box;
+    width: 100%;
+    height: auto;
+}
+
+/* QUIENES SOMOS */
+#quienes_somos {
+    padding: 5vh 10vw 5vh 0vw;
+    margin: 0vh 0vw;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    gap: 5vw;
+}
+
+#quienes_somos > :first-child {
+    display: inline-block;
+    transform: rotate(-90deg);
+}
+
+/* #quienes_somos > :last-child {
+    padding: 7vh 0vw 5vh 0vw;
+    margin: 0vh 0vw;
+} */
+
+#quienes_somos > :last-child > p {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* PREGUNTAS MÁS COMUNES */
+#preguntas {
+    padding:  5vh 10vw 15vh 10vw;
+    margin: 0vh 0vw;
+    box-sizing: border-box;
 }
 
 /* FORMULARIO */
