@@ -157,6 +157,31 @@ header > div > div > nav > ul {
     align-items: center;
 }
 
+/* INFORMACIÓN */
+#informacion {
+    padding:  5vh 10vw 15vh 10vw;
+    margin: 0vh 0vw;
+    box-sizing: border-box;
+}
+
+#informacion > div {
+    padding:  5vh 30vw 5vh 10vw;
+    margin: 0vh 0vw;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5vw;
+}
+
+#informacion > div > div {
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    gap: 5vw;
+}
+
+
 /* PREGUNTAS MÁS COMUNES */
 #preguntas {
     padding:  5vh 10vw 15vh 10vw;
