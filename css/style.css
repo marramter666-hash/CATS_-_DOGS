@@ -1,12 +1,25 @@
 :root {
     --color-negro: #000000;
     --color-blanco: #ffffff;
-    --color-morado1: #000000;
-    --color-morado2: #000000;
-    --color-amarillo1: #000000;
-    --color-amarillo2: #000000;
+    --color-morado1: #4446BC;
+    --color-morado2: #AAA4F9;
+    --color-amarillo1: #FFBF66;
+    --color-amarillo2: #F9D8A4;
+
     --fuente-principal: 'League Spartan', sans-serif;
     --fuente-detalle: 'Lemonada';
+
+    --size-20px: 1.25rem;
+    --size-24px: 1.5rem;
+    --size-28px: 1.75rem;
+    --size-30px: 1.875rem;
+    --size-32px: 2rem;
+    --size-36px: 2.25rem;
+    --size-38px: 2.375rem;
+    --size-40px: 2.5rem;
+    --size-48px: 3rem;
+    --size-64px: 4rem;
+    --size-200px: 12.5rem;
 }
 
 * {
@@ -20,6 +33,7 @@ body {
     margin: 0vh 0vw;
     box-sizing: border-box;
     font-family: var(--fuente-principal);
+    font-size: var(--size-24px);
 }
 
 
@@ -60,6 +74,7 @@ header {
     z-index: 100;
     position: fixed; 
     width: 100%;
+    font-weight: 200;
 }
 
 header > button {
@@ -83,7 +98,7 @@ header > div > div > nav > ul {
     display: flex;
     justify-content: center;
     border-radius: 15px;
-    border: var(--color-negro) solid 1px;
+    border: var(--color-morado1) solid 1px;
     background-color: var(--color-blanco);
 }
 
@@ -93,7 +108,8 @@ header > div > div > nav > ul {
     margin: 0vh 0vw;
     box-sizing: border-box;
     border-radius: 15px;
-    background-color: aqua;
+    background-color: var(--color-amarillo1);
+    border: var(--color-amarillo1) solid 1px;
 }
 
 .icono_header {
@@ -111,11 +127,11 @@ header > div > div > nav > ul {
     padding: 23vh 0vw 0vh 0vw;
     margin: 0vh 0vw;
     box-sizing: border-box;
-    background-color: aqua;
+    background-color: var(--color-morado1);
     margin-top: 0vh;
     display: flex;
     flex-direction: column;
-    gap: 8vh;
+    gap: 10vh;
 }
 
 #intro > :first-child {
@@ -128,6 +144,7 @@ header > div > div > nav > ul {
     flex-direction: column;
     justify-content: flex-start;
     gap: 5vh;
+    color: var(--color-blanco);
 }
 
 #intro > :first-child > div > img {
@@ -257,10 +274,18 @@ header > div > div > nav > ul {
 }
 
 .acordeon__item {
-    background-color: aquamarine;
+    background-color: var(--color-morado1);
+    border: 1px solid var(--color-blanco);
+    border-radius: 40px;
+    overflow: hidden;
+}
+
+.acordeon__item::after {
+    background-color: var(--color-blanco);
     border: 1px solid var(--color-blanco);
     border-radius: 50px;
     overflow: hidden;
+    border: var(--color-negro) solid 1px;
 }
 
 .acordeon__titulo {
@@ -268,9 +293,9 @@ header > div > div > nav > ul {
     display: flex;
     align-items: center;
     gap: 0.8rem;
-    padding: 1.1rem 1.3rem;
+    padding: 0.7rem 2.5rem;
     text-align: left;
-    color: var(--color-texto);
+    color: var(--color-blanco);
     background: none;
     border: none;
     cursor: pointer;
@@ -282,8 +307,8 @@ header > div > div > nav > ul {
     font-size: 1.5rem;
     font-weight: 400;
     line-height: 1;
-    color: var(--color-acento);
-    transition: transform var(--transicion);
+    color: var(--color-blanco);
+    transition: transform 0.4s;
 }
 
 .acordeon__titulo.abierto::after {
@@ -292,18 +317,18 @@ header > div > div > nav > ul {
 
 .acordeon__contenido {
     display: none;
-    padding: 0 1.3rem 1.3rem 3.1rem;
-    color: var(--color-suave);
+    padding: 1rem 4rem 3rem 7rem;
+    color: var(--color-blanco);
+
 }
 
 .acordeon__contenido p + p {
-    margin-top: 0.6rem;
+    margin-top: 1rem;
 }
 
 .acordeon__contenido strong {
-    color: var(--color-texto);
+    color: var(--color-morado1);
 }
-
 
 /* FORMULARIO */
 #formulario {
@@ -371,6 +396,49 @@ header > div > div > nav > ul {
     border: var(--color-negro) solid 1px;
 }
 
+/* MODALES FLOTANTES */
+/* #modal-bienvenida,
+#modal-detalle,
+#refuerzo {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+} */
+
+/* #modal-detalle,
+#refuerzo {
+    display: none;
+} */
+
+/* POP UPS */
+.pop_up_perritos_y_gatitos {
+    padding: 0vh 0vw;
+    margin: 0vh 0vw;
+    box-sizing: border-box;
+    width: 30vw;
+    height: 40vh;
+    border-radius: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 3vh;
+    background-color: rgb(234, 127, 255);
+}
+
+/* .pop_up_perritos_y_gatitos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 30vw;
+    height: 40vh;
+} */
+
 /* REFUERZO */
 #refuerzo {
     padding: 0vh 0vw;
@@ -401,7 +469,7 @@ footer {
     padding: 4vh 5vw 10vh 3vw;
     margin: 0vh 0vw;
     box-sizing: border-box;
-    background-color: aquamarine;
+    background-color: var(--color-morado1);
     display: flex;
     justify-content: right;
     flex-direction: column;

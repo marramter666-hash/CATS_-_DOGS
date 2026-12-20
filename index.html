@@ -19,6 +19,16 @@
 </head>
 
 <body>
+    <!-- ENLACE JS -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/api.js"></script>
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+    <script src="js/script.js"></script>    
+
+
+
+
+
     <header>
         <button id="btn-hamburguesa" type="button"><i class="fa-solid fa-bars"></i></button>
         <div id="buttom_navegacion">
@@ -58,7 +68,12 @@
                     <img src="img/gato1.png" alt="...">
                     <img src="img/perro1.png" alt="...">
                 </div>
-                <h1>UN LUGAR DONDE TODOS PUEDEN SER QUERIDOS</h1>
+                <div id="typed-strings">
+                    <p>UN LUGAR DONDE TODOS PUEDEN SER QUERIDOS</p>
+                    <p>Hola!</p>
+                </div>
+
+                <h1><span id="typed"></span></h1>
             </div>
             <div>
                 <img src="img/gatitos/PUNKI.png" alt="...">
@@ -96,7 +111,7 @@
             </div>
             <div id="galeria_peluditos">
                 <div data-id="peluditos1">
-                    <a href="#"><img src="#" alt=""></a>
+                    <a href="#"><img id="gato" class="foto" src="img/esperando.svg" alt="..."></a>
                 </div>
             </div>
         </section>
@@ -213,18 +228,20 @@
     <div id="modal-detalle" class="pop_up_peluditos"></div>
     <div id="modal-bienvenida" class="pop_up_perritos_y_gatitos">
         <div>
-            <p>*PUNKI</p>
-            <p>¿Qué prefieres?</p>
-        </div>
-        <div>
-            <button data-especie="gatos">
-                <img class="icono_header" src="img/gatitos/gatp2.png" alt="...">
-                Gatitos
-            </button>
-            <button data-especie="perros">
-                <img class="icono_header" src="img/gatitos/perro2.png" alt="...">
-                Perritos
-            </button>
+            <div>
+                <p>*PUNKI</p>
+                <p>¿Qué prefieres?</p>
+            </div>
+            <div>
+                <button data-especie="gatos">
+                    <img class="icono_header" src="img/gatitos/gatp2.png" alt="...">
+                    Gatitos
+                </button>
+                <button data-especie="perros">
+                    <img class="icono_header" src="img/gatitos/perro2.png" alt="...">
+                    Perritos
+                </button>
+            </div>
         </div>
     </div>
 
@@ -258,9 +275,4 @@
         </div>
     </footer>
 
-    <!-- ENLACE JS -->
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-    <script src="js/script.js"></script>
-    <script src="js/api.js"></script>
-</body>
 </html>
