@@ -258,6 +258,22 @@ header > div > div > nav > ul {
     padding: 4vh 10vw;
 }
 
+#filtro {
+    padding:  1vh 2vw;
+    background-color: var(--color-morado1);
+    font-family: var(--fuente-principal);
+    font-size: var(--size-24px);
+    border-radius: 15px;
+    color: var(--color-blanco);
+    border: var(--color-morado1) solid 1px;
+}
+
+#filtro > option {
+    padding:  2vh 2vw;
+    font-size: var(--size-20px);
+    font-weight: 200;
+}
+
 
 /* INFORMACIÓN */
 #informacion {
@@ -325,30 +341,6 @@ header > div > div > nav > ul {
     display: flex;
     justify-content: flex-end;
 }
-
-/* #carrusel_patrocinadores > div{
-    padding: 0vh 0vw;
-    margin: 3vh 0vw;
-    box-sizing: border-box;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-#carrusel_patrocinadores > div{
-    padding: 0vh 0vw;
-    margin: 0vh 0vw;
-    box-sizing: border-box;
-    width: 30vw;
-    height: 40vh;
-    border-radius: 25px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-    gap: 3vh;
-    border: var(--color-morado2) solid 2px;
-} */
 
 .swiper {
     padding: 0vh 0vw;
