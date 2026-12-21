@@ -1038,108 +1038,62 @@ footer > :last-child > div > nav > a:hover {
 }
 
 @media (max-width: 760px) {
-    /* HEADER */
+     /* HEADER MÓVIL */
     header {
-        padding: 2vh 5vw;
-        margin: 0vh 0vw;
-        box-sizing: border-box;
+        padding: 1.5rem 5vw;
+        height: auto;
+        position: fixed;
         top: 0;
-        height: 80px;
-        z-index: 100;
-        position: fixed; 
-        width: 100%;
-        font-weight: 200;
-    }
-
-    header > button {
-        display: flex;
-    }
-
-    /* .btn-hamburguesa {
-        display: flex;
-    } */
-
-    /* Oculto por defecto, jQuery lo despliega al hacer clic */
-    .buttom_navegacion {
-        display: none;
-        position: absolute;
-        top: 100%;
         left: 0;
         width: 100%;
-        background-color: var(--color-negro);
-        padding: 1rem 5vw;
-        box-sizing: border-box;
-        border-bottom-left-radius: 15px;
-        border-bottom-right-radius: 15px;
+        z-index: 100;
     }
 
-    .buttom_navegacion a {
-        display: block;
-        padding: 0.8rem 0;
-        border-top: 1px solid rgba(255, 255, 255, 0.12);
-    }
-
-    .header > div > nav > ul > li > a {
-        box-sizing: border-box;
-        margin: 0vh 0vw;
-        padding: 1vh 5vw;
-        border-radius: 10px;
-        display: flex;
-        justify-content: right;
-        background-color: aqua;
-        transition: all .3s ease-in-out;
-    }
-
-    .bottom_menu {
-        background-color: var(--color-blanco);
-    }
-
-    .header > nav > div > a {
-        box-sizing: border-box;
-        padding: 1vh 30vw;
-        border-radius: 10px;
-    }
-
-    .header > nav > .menu {
+    /* Botón hamburguesa visible en móvil */
+    #btn-hamburguesa {
         display: flex;
         align-items: center;
-        flex-direction: column;
-    }
-
-    header > div , 
-    header > div > nav > ul ,  
-    header > div > div ,
-    header > div > div > nav > ul {
-        display: flex;
-        justify-content: space-around;
-        align-items: center;
-        gap: 2vw;
-    }
-
-    .boton_header {
-        padding: 1vh 2vw;
-        margin: 0vh 0vw;
-        box-sizing: border-box;
-        display: flex;
         justify-content: center;
-        border-radius: 15px;
-        border: var(--color-morado1) solid 1px;
+        font-size: 1.6rem;
+        padding: 0.6rem 0.9rem;
+        border-radius: 12px;
         background-color: var(--color-blanco);
+        color: var(--color-morado1);
+        border: 2px solid var(--color-morado1);
     }
 
-    #btn-especie-header, 
-    #btn-especie-footer {
-        padding: 1vh 2vw;
-        margin: 0vh 0vw;
-        box-sizing: border-box;
-        border-radius: 15px;
-        background-color: var(--color-amarillo1);
-        border: var(--color-amarillo1) solid 1px;
+    #buttom_navegacion {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 1rem;
+        margin-top: 0.8rem;
+        padding: 1.5rem;
+        background-color: var(--color-blanco);
+        border-radius: 20px;
+    }
+
+    #buttom_navegacion nav ul,
+    #buttom_navegacion > div {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        gap: 0.8rem;
+    }
+
+    .boton_header,
+    #btn-especie-header {
+        width: 100%;
+        padding: 0.8rem 1rem;
+        text-align: center;
+        justify-content: center;
     }
 
     .icono_header {
-        width: 2vw;
+        width: 35px;
         height: auto;
+        align-self: center;
     }
 
     /* PELUDITOS - MÓVIL */
