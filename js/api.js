@@ -64,6 +64,30 @@ function cargarPatrocinadores() {
         });
 
 
-    
+
+        var perfilesPeluditos = []
+        var listaActualPeluditos = []
+
+        function cargarPeluditos(especie, filtro) {
+            var $galeria = $("#galeria_peluditos")
+
+            $galeria.html('<p class="estado-api">Cargando peluditos...</p>');
+
+            var url = "";
+            if (especie === "gatos") {
+                 if (filtro && filtro !== "") {
+                    url = " " + filtro + "&limit=8";
+                } else {
+                    var salto = Math.floor(Math.random() * 100);
+                    url = " " + salto;
+                }
+            } else {
+                if (filtro && filtro !== "") {
+                    url = " " + filtro + "/images/random/8";
+                } else {
+                    url = " ";
+                }
+            }
+        }
 }
 
