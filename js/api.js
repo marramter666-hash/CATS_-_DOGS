@@ -84,6 +84,7 @@ function cargarPeludos(especie, filtro) {
     var $galeria = $("#galeria_peluditos")
 
     $galeria.html('<p class="estado-api">Cargando peluditos...</p>');
+    
 
     var url = "";
     if (especie === "gatos") {
@@ -157,6 +158,7 @@ fetch(url)
             $galeria.append(tarjeta);
         });
     })
+
     .catch(function () {
 
         $galeria.html('<p class="estado-api error">Ha habido un error al conectar con el refugio :(</p>');

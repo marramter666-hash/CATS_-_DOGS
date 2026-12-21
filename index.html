@@ -228,9 +228,21 @@
         </section>
     </main>
 
-    <dialog id="modal_detalle" class="pop_up_peluditos">
-        <div>
-             <button id="cerrar_pop_up">Cerrar</button>
+    <dialog id="modal_detalle">
+        <div class="tarjeta-detalle">
+            <button id="cerrar_pop_up" type="button" aria-label="Cerrar ficha">✕</button>
+            
+            <div class="detalle-imagen">
+                <img id="modal-foto" src="#" alt="Foto del peludito">
+            </div>
+            
+            <div class="detalle-info">
+                <h3 id="modal-nombre">Nombre</h3>
+                <p id="modal-edad" class="detalle-dato">Edad: --</p>
+                <p id="modal-extra" class="detalle-dato">Raza / Etiquetas: --</p>
+                <p id="modal-gustos" class="detalle-gustos">Gustos: --</p>
+                <a href="formulario.html" class="btn-apadrinar-modal">¡APADRÍNAME!</a>
+            </div>
         </div>
     </dialog>
 

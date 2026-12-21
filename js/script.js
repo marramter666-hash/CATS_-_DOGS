@@ -3,7 +3,7 @@ $(document).ready(function () {
     let especieActual = "gatos";
 
 
-    
+
     const especieGuardada = localStorage.getItem("especieElegida");
     if (especieGuardada) {
         cambiarEspecie(especieGuardada);
@@ -121,6 +121,32 @@ $(document).ready(function () {
     $("#filtro").on("change", function () {
         var valorFiltro = $(this).val();
         cargarPeludos(especieActual, valorFiltro);
+    });
+
+
+    // ABRIR POP-UP DE DETALLE AL PULSAR EN CUALQUIER FOTO DE ANIMAL
+    $("#galeria_peluditos").on("click", ".tarjeta-peludo", function (e) {
+        e.preventDefault(); // Evita que si hay un enlace <a> recargue o salte arriba
+
+        var indice = $(this).attr("data-index");
+        var peludo = listaActualPeludos[indice];
+
+        console.log("Clic en peludo:", indice, peludo); 
+
+        if (peludo && document.getElementById("modal_detalle")) {
+            $("#modal-foto").attr("src", peludo.foto).attr("alt", peludo.nombre);
+            $("#modal-nombre").text(peludo.nombre);
+            $("#modal-edad").text("Edad: " + peludo.edad);
+            $("#modal-extra").text(peludo.datoExtra);
+            $("#modal-gustos").text("Gustos: " + peludo.gustos);
+
+            document.getElementById("modal_detalle").showModal();
+        }
+    });
+
+    // CERRAR POP-UP (pulsando en la X o fuera de la tarjeta)
+    $("#cerrar_pop_up").on("click", function () {
+        document.getElementById("modal_detalle").close();
     });
 
 });
