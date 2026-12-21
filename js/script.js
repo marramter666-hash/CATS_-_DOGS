@@ -46,15 +46,20 @@ $(document).ready(function () {
             loop: true,
             spaceBetween: 24,
             slidesPerView: 1.2,
-            navigation: {
-                nextEl: '.swiper-button-next',
-                prevEl: '.swiper-button-prev',
+            autoplay: {
+                delay: 2500,
+                disableOnInteraction: false
             },
             breakpoints: {
                 768: { slidesPerView: 2.2 }, 
                 1024: { slidesPerView: 3.3 }  
             }
         });
+
+    if ($("#carrusel_patrocinadores").length) {
+        cargarPatrocinadores();
+    }
+
 
 
     // MENÚ HAMBURGUESA
