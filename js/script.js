@@ -41,6 +41,22 @@ $(document).ready(function () {
         });
     }
 
+    // LIBRERIA SWIPER
+    const swiper = new Swiper('.swiper', {
+            loop: true,
+            spaceBetween: 24,
+            slidesPerView: 1.2,
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+            },
+            breakpoints: {
+                768: { slidesPerView: 2.2 }, 
+                1024: { slidesPerView: 3.3 }  
+            }
+        });
+
+
     // MENÚ HAMBURGUESA
     $("#btn-hamburguesa").on("click", function () {
         $("#buttom_navegacion").slideToggle();

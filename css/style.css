@@ -315,16 +315,18 @@ header > div > div > nav > ul {
 
 /* PATROCINADORES */
 #patrocinadores {
-    padding:  5vh 10vw 15vh 10vw;
-    margin: 0vh 0vw;
+    padding:  5vh 0vw 15vh 0vw;
+    width: 100%;
+    overflow: hidden;
 }
 
 #patrocinadores > h3{
+    padding:  0vh 10vw 0vh 10vw;
     display: flex;
     justify-content: flex-end;
 }
 
-#carrusel_patrocinadores > div{
+/* #carrusel_patrocinadores > div{
     padding: 0vh 0vw;
     margin: 3vh 0vw;
     box-sizing: border-box;
@@ -346,6 +348,23 @@ header > div > div > nav > ul {
     flex-direction: column;
     gap: 3vh;
     border: var(--color-morado2) solid 2px;
+} */
+
+.swiper {
+    padding: 0vh 0vw;
+    margin: 7vh 0vw;
+    box-sizing: border-box;
+    width: 600px;
+    height: 300px;
+    width: 100%;
+    padding: 2vh 5vw;
+}
+
+.swiper-slide {
+    border: 2px solid var(--color-morado1);
+    border-radius: 25px;
+    padding: 2rem;
+    box-sizing: border-box;
 }
 
 /* PREGUNTAS MÁS COMUNES */
@@ -794,6 +813,8 @@ footer > :last-child > div > nav > a:hover {
     /* PATROCINADORES */
     #patrocinadores {
         padding:  5vh 10vw 10vh 10vw;
+        width: 100%;
+        overflow: hidden;
     }
 
     #carrusel_patrocinadores > div{
@@ -874,9 +895,9 @@ footer > :last-child > div > nav > a:hover {
         display: flex;
     }
 
-    .btn-hamburguesa {
+    /* .btn-hamburguesa {
         display: flex;
-    }
+    } */
 
     /* Oculto por defecto, jQuery lo despliega al hacer clic */
     .buttom_navegacion {
@@ -898,14 +919,14 @@ footer > :last-child > div > nav > a:hover {
         border-top: 1px solid rgba(255, 255, 255, 0.12);
     }
 
-    .header > nav > div > div > a {
+    .header > div > nav > ul > li > a {
         box-sizing: border-box;
         margin: 0vh 0vw;
         padding: 1vh 5vw;
         border-radius: 10px;
         display: flex;
         justify-content: right;
-        background-color: var(--color-blanco);
+        background-color: aqua;
         transition: all .3s ease-in-out;
     }
 
