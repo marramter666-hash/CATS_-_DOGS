@@ -326,7 +326,7 @@ header > div > div > nav > ul {
 
 #carrusel_patrocinadores > div{
     padding: 0vh 0vw;
-    margin: 0vh 0vw;
+    margin: 3vh 0vw;
     box-sizing: border-box;
     display: flex;
     justify-content: center;
@@ -713,9 +713,252 @@ footer > :last-child > div > nav > a:hover {
 
 
 @media (max-width: 1024px) {
+    /* HEADER */
+    header {
+        padding: 2vh 1vw;
+    }
+
+    /* QUIENES SOMOS */
+    #quienes_somos {
+        padding: 10vh 5vw 6vh 0vw;
+        margin: 0vh 0vw;
+        box-sizing: border-box;
+        display: flex;
+        justify-content: space-between;
+        gap: 4vw;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #quienes_somos > :first-child {
+        display: inline-block;
+        transform: rotate(-90deg);
+        height: fit-content; 
+        align-self: center;
+        font-family: var(--fuente-detalle);
+        font-size: var(--size-200px);
+        line-height: 1.2;
+        color: var(--color-morado1);
+    }
+
+    #quienes_somos > :last-child > p {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        font-size: var(--size-20px);
+        font-weight: 200;
+        line-height: 1.5;
+    }
+
+
+
+
+
+
+    /* PELUDITOS */
+    #peluditos {
+        padding:  5vh 10vw 15vh 10vw;
+        margin: 0vh 0vw;
+        box-sizing: border-box;
+    }
+
+    #peluditos > :first-child{
+        display: flex;
+        justify-content: space-between;
+    }
+
+    #galeria_peluditos {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 2rem;
+        padding: 4vh 10vw;
+    }
+
+
+    /* INFORMACIÓN */
+    #informacion {
+        padding:  5vh 5vw 7vh 5vw;
+    }
+
+    #informacion > div {
+        padding:  0vh 3vw 0vh 7vw;
+    }
+
+    .texto_corto {
+        width: 35vw;
+        height: 15vh;
+    }
+
+    /* PATROCINADORES */
+    #patrocinadores {
+        padding:  5vh 10vw 10vh 10vw;
+    }
+
+    #carrusel_patrocinadores > div{
+        padding: 0vh 0vw;
+        margin: 3vh 0vw;
+        box-sizing: border-box;
+        width: 60vw;
+        height: 20vh;
+    }
+
+    /* FORMULARIO */
+    #formulario {
+        padding: 15vh 7vw;
+        margin: 0vh 0vw;
+        box-sizing: border-box;
+        display: flex;
+        justify-content: right;
+        flex-direction: column;
+        gap: 10vh;
+    }
+
+    #formulario > div {
+        display: flex;
+        justify-content: right;
+        flex-direction: column;
+        gap: 3vh;
+    }
+
+    #form-apadrinar {
+        margin: 0vh 0vw;
+    }
+
+    /* POP UPS */
+    .pop_up_peluditos > div {
+        width: 90vw;
+        height: 70vh;
+    }
+
+    .pop_up_perritos_y_gatitos > div {
+        width: 60vw;
+        height: 30vh;
+    }
+
+
+    /* REFUERZO */
+    #refuerzo > div {
+        width: 60vw;
+        height: 30vh;
+    }
+
+    /* FOOTER */
+    footer > :last-child > div {
+        gap: 5vw;
+    }
+
+    .img_footer {
+        width: auto;
+        height: 7vh;
+    }
 
 }
 
 @media (max-width: 760px) {
+    /* HEADER */
+    header {
+        padding: 2vh 5vw;
+        margin: 0vh 0vw;
+        box-sizing: border-box;
+        top: 0;
+        height: 80px;
+        z-index: 100;
+        position: fixed; 
+        width: 100%;
+        font-weight: 200;
+    }
+
+    header > button {
+        display: flex;
+    }
+
+    .btn-hamburguesa {
+        display: flex;
+    }
+
+    /* Oculto por defecto, jQuery lo despliega al hacer clic */
+    .buttom_navegacion {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: var(--color-negro);
+        padding: 1rem 5vw;
+        box-sizing: border-box;
+        border-bottom-left-radius: 15px;
+        border-bottom-right-radius: 15px;
+    }
+
+    .buttom_navegacion a {
+        display: block;
+        padding: 0.8rem 0;
+        border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .header > nav > div > div > a {
+        box-sizing: border-box;
+        margin: 0vh 0vw;
+        padding: 1vh 5vw;
+        border-radius: 10px;
+        display: flex;
+        justify-content: right;
+        background-color: var(--color-blanco);
+        transition: all .3s ease-in-out;
+    }
+
+    .bottom_menu {
+        background-color: var(--color-blanco);
+    }
+
+    .header > nav > div > a {
+        box-sizing: border-box;
+        padding: 1vh 30vw;
+        border-radius: 10px;
+    }
+
+    .header > nav > .menu {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    header > div , 
+    header > div > nav > ul ,  
+    header > div > div ,
+    header > div > div > nav > ul {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        gap: 2vw;
+    }
+
+    .boton_header {
+        padding: 1vh 2vw;
+        margin: 0vh 0vw;
+        box-sizing: border-box;
+        display: flex;
+        justify-content: center;
+        border-radius: 15px;
+        border: var(--color-morado1) solid 1px;
+        background-color: var(--color-blanco);
+    }
+
+    #btn-especie-header, 
+    #btn-especie-footer {
+        padding: 1vh 2vw;
+        margin: 0vh 0vw;
+        box-sizing: border-box;
+        border-radius: 15px;
+        background-color: var(--color-amarillo1);
+        border: var(--color-amarillo1) solid 1px;
+    }
+
+    .icono_header {
+        width: 2vw;
+        height: auto;
+    }
 
 }
