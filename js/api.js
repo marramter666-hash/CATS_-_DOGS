@@ -41,47 +41,26 @@ function cargarPatrocinadores() {
 
                     $contenedor.append(tarjetaHTML);
             });
+                
+            
+            const swiper = new Swiper('.swiper', {
+                    loop: true,
+                    spaceBetween: 24,
+                    slidesPerView: 1.2,
+                    autoplay: {
+                        delay: 2500,
+                        disableOnInteraction: false
+                    },
+                    breakpoints: {
+                        768: { slidesPerView: 2.2 }, 
+                        1024: { slidesPerView: 3.3 }  
+                    }
+                });
+
         })
 
         .catch(function () {
             $contenedor.html('<p class="estado-api error">No se han podido cargar los patrocinadores.</p>');
         });
 }
-
-//    try {
-//     var respuesta = await fetch("https://randomuser.me");
-
-//     if (!respuesta.ok) {
-//         throw new Error("Error al conectar con RandomUser");
-//     }
-
-
-//     var datos = await respuesta.json();
-
-//     datos.results.forEach(function (usuario, index) {
-//             var nombreCompleto = usuario.name.first + " " + usuario.name.last;
-//             var ciudad = usuario.location.city;
-//             var foto = usuario.picture.large;
-//             var comentario = testimonios[index % testimonios.length];
-
-//             var tarjetaHTML = `
-//                 <div class="swiper-slide tarjeta-patrocinador">
-//                     <div class="patrocinador-cabecera">
-//                         <img src="${foto}" alt="${nombreCompleto}">
-//                         <div>
-//                             <h4>${nombreCompleto}</h4>
-//                             <p class="patrocinador-ciudad">${ciudad}</p>
-//                         </div>
-//                     </div>
-//                     <p class="patrocinador-texto">"${comentario}"</p>
-//                 </div>
-//             `;
-
-//             $contenedor.append(tarjetaHTML);
-
-//             .catch(function() {
-//                 $("#estado").text("No se ha podeido cargar.");
-//             })  
-
-//         });
 

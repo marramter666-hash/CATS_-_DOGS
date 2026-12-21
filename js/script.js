@@ -42,19 +42,19 @@ $(document).ready(function () {
     }
 
     // LIBRERIA SWIPER
-    const swiper = new Swiper('.swiper', {
-            loop: true,
-            spaceBetween: 24,
-            slidesPerView: 1.2,
-            autoplay: {
-                delay: 2500,
-                disableOnInteraction: false
-            },
-            breakpoints: {
-                768: { slidesPerView: 2.2 }, 
-                1024: { slidesPerView: 3.3 }  
-            }
-        });
+    // const swiper = new Swiper('.swiper', {
+    //         loop: true,
+    //         spaceBetween: 24,
+    //         slidesPerView: 1.2,
+    //         autoplay: {
+    //             delay: 2500,
+    //             disableOnInteraction: false
+    //         },
+    //         breakpoints: {
+    //             768: { slidesPerView: 2.2 }, 
+    //             1024: { slidesPerView: 3.3 }  
+    //         }
+    //     });
 
     if ($("#carrusel_patrocinadores").length) {
         cargarPatrocinadores();

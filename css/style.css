@@ -346,9 +346,9 @@ header > div > div > nav > ul {
     padding: 0vh 0vw;
     margin: 7vh 0vw;
     box-sizing: border-box;
-    width: 600px;
+    /* width: 600px;
     height: 300px;
-    width: 100%;
+    width: 100%; */
     padding: 2vh 5vw;
 }
 
@@ -357,6 +357,9 @@ header > div > div > nav > ul {
     border-radius: 25px;
     padding: 2rem;
     box-sizing: border-box;
+    width: 600px;
+    height: 300px;
+    width: 100%;
 }
 
 /* PREGUNTAS MÁS COMUNES */
