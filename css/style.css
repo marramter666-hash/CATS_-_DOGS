@@ -22,6 +22,13 @@
     --size-200px: 4.5rem;
 }
 
+body.tema-perros {
+    --color-morado1: #FFBF66;
+    --color-morado2: #F9D8A4;
+    --color-amarillo1: #4446BC;
+    --color-amarillo2: #AAA4F9;
+}
+
 * {
     padding: 0;
     margin: 0;
@@ -210,7 +217,7 @@ header > div > div > nav > ul {
     display: inline-block;
     transform: rotate(-90deg);
     height: fit-content; 
-    align-self: left;
+    align-self: center;
     font-family: var(--fuente-detalle);
     font-size: var(--size-200px);
     line-height: 1.2;
@@ -629,7 +636,6 @@ header > div > div > nav > ul {
 }
 
 #modal-detalle,
-#modal-bienvenida,
 #refuerzo {
     display: none;
 }
@@ -674,7 +680,7 @@ footer > :last-child > div ,
 footer > :last-child > div > div {
     display: flex;
     justify-content: space-between;
-    align-items: end;
+    align-items: flex-end;
 }
 
 footer > :last-child > div {
@@ -699,4 +705,17 @@ footer > :last-child > div > nav > a:hover {
 .img_footer {
     width: auto;
     height: 10vh;
+}
+
+
+
+
+
+
+@media (max-width: 1024px) {
+
+}
+
+@media (max-width: 760px) {
+
 }

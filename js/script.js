@@ -1,42 +1,64 @@
 $(document).ready(function () {
-    var typed = new Typed("#typed", {
-        stringsElement: '#typed-strings',
-        typeSpeed: 50,
-        backSpeed: 30,
-        backDelay: 500,
-        startDelay: 1000,
-        loop: true,
+    // VARIABLE Y FUNCIÓN PRINCIPAL
+    let especieActual = "gatos";
+
+    function cambiarEspecie(nuevaEspecie) {
+        especieActual = nuevaEspecie;
+
+        if (especieActual === "perros") {
+            $("body").addClass("tema-perros");
+            $("#btn-especie-header, #btn-especie-footer").text("GATITOS");
+        } else {
+            $("body").removeClass("tema-perros");
+            $("#btn-especie-header, #btn-especie-footer").text("PERRITOS");
+        }
+
+        $(".img-tema").each(function () {
+            const rutaNueva = (especieActual === "perros") ? $(this).data("perros") : $(this).data("gatos");
+            $(this).attr("src", rutaNueva);
+        });
+
+        localStorage.setItem("especieElegida", nuevaEspecie);
+    }
+
+
+
+
+    const especieGuardada = localStorage.getItem("especieElegida");
+    if (especieGuardada) {
+        cambiarEspecie(especieGuardada);
+    }
+
+    // LIBRERÍA TYPED.JS
+    if ($("#typed").length) {
+        var typed = new Typed("#typed", {
+            stringsElement: '#typed-strings',
+            typeSpeed: 50,
+            backSpeed: 30,
+            backDelay: 500,
+            startDelay: 1000,
+            loop: true
+        });
+    }
+
+    // MENÚ HAMBURGUESA
+    $("#btn-hamburguesa").on("click", function () {
+        $("#buttom_navegacion").slideToggle();
+        $(this).toggleClass("abierto");
     });
 
-})
+    // ACORDEÓN
+    $(".acordeon__titulo").on("click", function () {
+        var contenido = $(this).next();
+        $(".acordeon__contenido").not(contenido).slideUp();
+        $(".acordeon__titulo").not(this).removeClass("abierto");
 
+        contenido.slideToggle("slow");
+        $(this).toggleClass("abierto");
+    });
 
-//MENÚ HAMBURGESA
-$("#btn-hamburguesa").on("click", function () {
-    $("#buttom_navegacion").slideToggle();
-    $(this).toggleClass("abierto");
-});
-
-
-
-// ACORDEÓN
-$(".acordeon__titulo").on("click", function() {
-
-    // console.log($(this).next());
-
-    var contenido = $(this).next();
-
-    $(".acordeon__contenido").not(contenido).slideUp();
-    $(".acordeon__titulo").not(this).removeClass("abierto");
-
-    
-    contenido.slideToggle("slow");
-    $(this).toggleClass("abierto");
-})
-
-
-// VALIDACIÓN FORMULARIO
-$("#form-apadrinar").on("submit", function (e) {
+    // VALIDACIÓN FORMULARIO
+    $("#form-apadrinar").on("submit", function (e) {
         e.preventDefault();
 
         const nombre = $("#nombre").val().trim();
@@ -46,10 +68,19 @@ $("#form-apadrinar").on("submit", function (e) {
         if (nombre === "" || email === "" || tel === "") {
             alert("¡Ups! Por favor, rellena el formulario para apadrinar.");
         } else {
-
-
             $("#refuerzo").fadeIn().css("display", "flex");
         }
+    });
 
+    // EVENTOS DE CAMBIO DE ESPECIE
+    $("#modal-bienvenida button").on("click", function () {
+        const elegida = $(this).data("especie");
+        cambiarEspecie(elegida);
+        $("#modal-bienvenida").fadeOut();
+    });
 
-})
+    $("#btn-especie-header, #btn-especie-footer").on("click", function () {
+        const siguiente = (especieActual === "gatos") ? "perros" : "gatos";
+        cambiarEspecie(siguiente);
+    });
+});
