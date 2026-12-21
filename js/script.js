@@ -41,21 +41,6 @@ $(document).ready(function () {
         });
     }
 
-    // LIBRERIA SWIPER
-    // const swiper = new Swiper('.swiper', {
-    //         loop: true,
-    //         spaceBetween: 24,
-    //         slidesPerView: 1.2,
-    //         autoplay: {
-    //             delay: 2500,
-    //             disableOnInteraction: false
-    //         },
-    //         breakpoints: {
-    //             768: { slidesPerView: 2.2 }, 
-    //             1024: { slidesPerView: 3.3 }  
-    //         }
-    //     });
-
     if ($("#carrusel_patrocinadores").length) {
         cargarPatrocinadores();
     }
@@ -103,5 +88,19 @@ $(document).ready(function () {
     $("#btn-especie-header, #btn-especie-footer").on("click", function () {
         const siguiente = (especieActual === "gatos") ? "perros" : "gatos";
         cambiarEspecie(siguiente);
+    });
+
+
+    const enlaceAbrir = document.getElementById('abrir_pop_up');
+    const botonCerrar = document.getElementById('cerrar_pop_up');
+    const popup = document.getElementById('modal_detalle');
+
+    enlaceAbrir.addEventListener('click', function(e) {
+    e.preventDefault(); 
+    popup.showModal();  
+    });
+
+    botonCerrar.addEventListener('click', function() {
+    popup.close();
     });
 });

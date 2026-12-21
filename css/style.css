@@ -638,7 +638,7 @@ header > div > div > nav > ul {
 
 /* MODALES FLOTANTES */
 #modal-bienvenida,
-#modal-detalle,
+#modal_detalle,
 #refuerzo {
     position: fixed;
     inset: 0;
@@ -649,7 +649,7 @@ header > div > div > nav > ul {
     z-index: 999;
 }
 
-#modal-detalle,
+#modal_detalle,
 #refuerzo {
     display: none;
 }
