@@ -241,7 +241,7 @@ header > div > div > nav > ul {
 
 /* PELUDITOS */
 #peluditos {
-    padding:  5vh 10vw 15vh 10vw;
+    padding:  15vh 10vw 15vh 10vw;
     margin: 0vh 0vw;
     box-sizing: border-box;
 }
@@ -259,7 +259,7 @@ header > div > div > nav > ul {
 }
 
 #filtro {
-    padding:  1vh 2vw;
+    padding:  2vh 2vw;
     background-color: var(--color-morado1);
     font-family: var(--fuente-principal);
     font-size: var(--size-24px);
@@ -272,6 +272,32 @@ header > div > div > nav > ul {
     padding:  2vh 2vw;
     font-size: var(--size-20px);
     font-weight: 200;
+}
+
+#galeria_peluditos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    padding: 4vh 10vw;
+}
+
+.tarjeta-peludo {
+    aspect-ratio: 1 / 1;
+    border-radius: 25px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.tarjeta-peludo:hover {
+    transform: scale(1.04);
+}
+
+.tarjeta-peludo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
 }
 
 

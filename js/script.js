@@ -2,34 +2,14 @@ $(document).ready(function () {
     // VARIABLE Y FUNCIÓN PRINCIPAL
     let especieActual = "gatos";
 
-    function cambiarEspecie(nuevaEspecie) {
-        especieActual = nuevaEspecie;
 
-        if (especieActual === "perros") {
-            $("body").addClass("tema-perros");
-            $("#btn-especie-header, #btn-especie-footer").text("GATITOS");
-        } else {
-            $("body").removeClass("tema-perros");
-            $("#btn-especie-header, #btn-especie-footer").text("PERRITOS");
-        }
-
-        $(".img-tema").each(function () {
-            const rutaNueva = (especieActual === "perros") ? $(this).data("perros") : $(this).data("gatos");
-            $(this).attr("src", rutaNueva);
-        });
-
-        localStorage.setItem("especieElegida", nuevaEspecie);
-    }
-
-
-
-
+    
     const especieGuardada = localStorage.getItem("especieElegida");
     if (especieGuardada) {
         cambiarEspecie(especieGuardada);
     }
 
-    // LIBRERÍA TYPED.JS
+    // LIBRERÍA TYPED.JS Y CARRUSEL
     if ($("#typed").length) {
         var typed = new Typed("#typed", {
             stringsElement: '#typed-strings',
@@ -91,16 +71,56 @@ $(document).ready(function () {
     });
 
 
-    const enlaceAbrir = document.getElementById('abrir_pop_up');
-    const botonCerrar = document.getElementById('cerrar_pop_up');
-    const popup = document.getElementById('modal_detalle');
+    // LLAMADA A LAS IMÁGENES
+    if ($("#galeria_peluditos").length) {
+        cargarPeludos(especieActual, "");
+    }
 
-    enlaceAbrir.addEventListener('click', function(e) {
-    e.preventDefault(); 
-    popup.showModal();  
+    function cambiarEspecie(nuevaEspecie) {
+    especieActual = nuevaEspecie;
+
+        if (especieActual === "perros") {
+            $("body").addClass("tema-perros");
+            $("#btn-especie-header, #btn-especie-footer").text("GATITOS");
+            $("#filtro").html(`
+                <option value="">Todas las razas</option>
+                <option value="beagle">Beagle</option>
+                <option value="pug">Pug</option>
+                <option value="husky">Husky</option>
+                <option value="boxer">Boxer</option>
+            `);
+        } else {
+            $("body").removeClass("tema-perros");
+            $("#btn-especie-header, #btn-especie-footer").text("PERRITOS");
+            $("#filtro").html(`
+                <option value="">Elige una etiqueta</option>
+                <option value="cute">cute (monos)</option>
+                <option value="orange">orange (naranjas)</option>
+                <option value="black">black (negros)</option>
+                <option value="white">white (blancos)</option>
+                <option value="calico">calico (tricolor)</option>
+                <option value="sleeping">sleeping (durmiendo)</option>
+            `);
+        }
+
+        $(".img-tema").each(function () {
+            var rutaNueva = (especieActual === "perros") ? $(this).attr("data-perros") : $(this).attr("data-gatos");
+            $(this).attr("src", rutaNueva);
+        });
+
+        localStorage.setItem("especieElegida", nuevaEspecie);
+
+        if ($("#galeria_peluditos").length) {
+            cargarPeludos(especieActual, "");
+        }
+
+    }
+
+
+    // LLAMADA A LAS IMÁGENES-EN CASO DE QUE SE CAMBIE DE TEMA
+    $("#filtro").on("change", function () {
+        var valorFiltro = $(this).val();
+        cargarPeludos(especieActual, valorFiltro);
     });
 
-    botonCerrar.addEventListener('click', function() {
-    popup.close();
-    });
 });

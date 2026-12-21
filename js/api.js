@@ -1,4 +1,7 @@
 function cargarPatrocinadores() {
+
+
+    // API DE PATROCINADORES
    var $contenedor = $("#carrusel_patrocinadores");
 
     var testimonios = [
@@ -63,99 +66,100 @@ function cargarPatrocinadores() {
             $contenedor.html('<p class="estado-api error">No se han podido cargar los patrocinadores.</p>');
         });
 
+    }
 
 
 
 
 
+// APIS DE PERROS Y GATOS
+var perfilesPeludos = [
+    { nombre: "Espinaca", edad: "2 años", gustos: "Dormir al sol y las latitas de atún." },
+    { nombre: "Croqueta", edad: "8 meses", gustos: "Jugar con pelotas de papel y pedir mimos." }
+]
 
+var listaActualPeludos = []
 
+function cargarPeludos(especie, filtro) {
+    var $galeria = $("#galeria_peluditos")
 
+    $galeria.html('<p class="estado-api">Cargando peluditos...</p>');
 
-
-
-        var perfilesPeluditos = []
-        var listaActualPeluditos = []
-
-        function cargarPeluditos(especie, filtro) {
-            var $galeria = $("#galeria_peluditos")
-
-            $galeria.html('<p class="estado-api">Cargando peluditos...</p>');
-
-            var url = "";
-            if (especie === "gatos") {
-                 if (filtro && filtro !== "") {
-                    url = " " + filtro + "&limit=8";
-                } else {
-                    var salto = Math.floor(Math.random() * 100);
-                    url = " " + salto;
-                }
-            } else {
-                if (filtro && filtro !== "") {
-                    url = " " + filtro + "/images/random/8";
-                } else {
-                    url = " ";
-                }
-            }
+    var url = "";
+    if (especie === "gatos") {
+            if (filtro && filtro !== "") {
+            url = "https://cataas.com/api/cats?tags=" + filtro + "&limit=8";
+        } else {
+            var salto = Math.floor(Math.random() * 100);
+            url = "https://cataas.com/api/cats?limit=8&skip=" + salto;
         }
-
-        fetch(url)
-            .then(function(response) {
-                return response.json();
-            })
-            .then(function(datos) {
-                console.log(datos);
-                listaActualPeluditos = [];
-
-
-                if (especie === "gatos") {
-                    datos.forEach(function (gato, index) {
-                        var perfil = perfilesPeluditos[index % perfilesPeluditos.length];
-                        var idGato = gato.id || gato._id;
-                        var etiquetas = (gato.tags && gato.tags.length > 0) ? gato.tags.join(", ") : "Cariñoso";
-
-                        listaActualPeluditos.push({
-                            nombre: perfil.nombre,
-                            edad: perfil.edad,
-                            gustos: perfil.gustos,
-                            foto: " " + idGato,
-                            datoExtra: "Etiquetas: " + etiquetas
-                        });
-                    });
-                } else {
-                    datos.message.forEach(function(urlFoto, index) {
-                        var perfil = perfilesPeluditos[index % perfilesPeluditos.length];
-                        var partes = urlFoto.split("/");
-                        var raza = pasrtes [4] ? partes[4].replace("-", " ") : "Mestizo";
-
-                        listaActualPeludos.push({
-                            nombre: perfil.nombre,
-                            edad: perfil.edad,
-                            gustos: perfil.gustos,
-                            foto: urlFoto,
-                            datoExtra: "Raza: " + raza
-                        });
-                    })
-                }
-
-                if (listaActualPeludos.length === 0) {
-                    $galeria.html('<p class="estado-api">No hemos encontrado peluditos con ese filtro.</p>');
-                    return;
-                }
+    } else {
+        if (filtro && filtro !== "") {
+            url = "https://dog.ceo/api/breed/" + filtro + "/images/random/8";
+        } else {
+            url = "https://dog.ceo/api/breeds/image/random/8";
+        }
+    }
 
 
-                $galeria.empty();
-                listaActualPeludos.forEach(function (peludo, index) {
-                    var tarjeta = `
-                        <div class="tarjeta-peludo" data-index="${index}">
-                            <img src="${peludo.foto}" alt="${peludo.nombre}">
-                        </div>
-                    `;
-                    $galeria.append(tarjeta);
+fetch(url)
+    .then(function(response) {
+        return response.json();
+    })
+    .then(function(datos) {
+        console.log(datos);
+        listaActualPeludos = [];
+
+
+        if (especie === "gatos") {
+            datos.forEach(function (gato, index) {
+                var perfil = perfilesPeludos[index % perfilesPeludos.length];
+                var idGato = gato.id || gato._id;
+                var etiquetas = (gato.tags && gato.tags.length > 0) ? gato.tags.join(", ") : "Cariñoso";
+
+                listaActualPeludos.push({
+                    nombre: perfil.nombre,
+                    edad: perfil.edad,
+                    gustos: perfil.gustos,
+                    foto: "https://cataas.com/cat/" + idGato,
+                    datoExtra: "Etiquetas: " + etiquetas
+                });
+            });
+        } else {
+            datos.message.forEach(function(urlFoto, index) {
+                var perfil = perfilesPeludos[index % perfilesPeludos.length];
+                var partes = urlFoto.split("/");
+                var raza = partes [4] ? partes[4].replace("-", " ") : "Mestizo";
+
+                listaActualPeludos.push({
+                    nombre: perfil.nombre,
+                    edad: perfil.edad,
+                    gustos: perfil.gustos,
+                    foto: urlFoto,
+                    datoExtra: "Raza: " + raza
                 });
             })
-            .catch(function () {
-                // Estado 3: Error
-                $galeria.html('<p class="estado-api error">Ha habido un error al conectar con el refugio :(</p>');
-            });
+        }
+
+        if (listaActualPeludos.length === 0) {
+            $galeria.html('<p class="estado-api">No hemos encontrado peluditos con ese filtro.</p>');
+            return;
+        }
+
+
+        $galeria.empty();
+        listaActualPeludos.forEach(function (peludo, index) {
+            var tarjeta = `
+                <div class="tarjeta-peludo" data-index="${index}">
+                    <img src="${peludo.foto}" alt="${peludo.nombre}">
+                </div>
+            `;
+            $galeria.append(tarjeta);
+        });
+    })
+    .catch(function () {
+
+        $galeria.html('<p class="estado-api error">Ha habido un error al conectar con el refugio :(</p>');
+    });
+    
 }
