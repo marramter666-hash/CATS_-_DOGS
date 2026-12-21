@@ -23,9 +23,9 @@
 }
 
 body.tema-perros {
-    --color-morado1: #FFBF66;
+    --color-morado1: #f88d29;
     --color-morado2: #F9D8A4;
-    --color-amarillo1: #4446BC;
+    --color-amarillo1: #4749a8;
     --color-amarillo2: #AAA4F9;
 }
 
@@ -386,6 +386,35 @@ header > div > div > nav > ul {
     width: 600px;
     height: 300px;
     width: 100%;
+}
+
+.patrocinador-cabecera img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--color-amarillo1);
+}
+
+.patrocinador-cabecera h4 {
+    font-family: var(--fuente-principal);
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--color-morado1);
+}
+
+.patrocinador-ciudad {
+    font-size: 0.95rem;
+    color: #666666;
+}
+
+.patrocinador-texto {
+    padding:  3vh 0vw 0vh 0vw;
+    font-family: var(--fuente-principal);
+    font-size: 1.1rem;
+    line-height: 1;
+    color: var(--color-negro);
+    font-style: italic;
 }
 
 /* PREGUNTAS MÁS COMUNES */
