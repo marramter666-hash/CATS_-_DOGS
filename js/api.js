@@ -62,5 +62,8 @@ function cargarPatrocinadores() {
         .catch(function () {
             $contenedor.html('<p class="estado-api error">No se han podido cargar los patrocinadores.</p>');
         });
+
+
+    
 }
 
